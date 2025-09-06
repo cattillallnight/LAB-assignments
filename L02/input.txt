@@ -1,0 +1,12 @@
+0|EX000001|Nguyen|An|1990|123 Le Loi, Q1, HCM|0901123456|an.nguyen@example.com|5|Java
+0|EX000002|Tran|Binh|1988|45 Tran Hung Dao - Ha Noi|0909988776|tran.binh@example.com|8|C#
+1|FR000001|Le|Hoa|1998|88 Ly Tu Trong / Da Nang|0911222333|lehoa@edu.vn|2020|Good|HCMUT
+1|FR000002|Pham|Lan|1997|19 Nguyen Trai, Q5, HCM|0933444555|lan.pham@vnua.edu.vn|2019|Excellence|VNUA
+2|IN000001|Do|Minh|2002|11 Phan Dinh Phung / Hue|0922333444|minhdo@stu.hust.edu.vn|Software Engineering|3|HUST
+2|IN000002|Ho|Thuy|2003|27 Le Van Sy - District 3|0977888999|thuyho@fpt.edu.vn|Business|2|FPTU
+0|QQ111111|TRAN|THI E|1960|100, Binh Thuy, Can Tho|0945454545|thiethie@thie.vn|10|thu y
+0|NN444444|Truong Hoang|Hiep|2000|15, Chau Thanh, Dong Thap|0876787879|teoir@thspoj.uk|1|su pham
+0|II888888|DUONG THI|M|2002|Binh Thuy, Can Tho|0345634567|binhtuy@cantho.lk|1|su pham
+2|PP888888|Truong Van|L|2005|Quan 11, TP HCM|05343434343|truong1%ah@sd-ss.dfd|Cong nghe thuc pham|7|DH Can Tho
+2|JJ888888|Nguyen Hai Nam|Hoang|2004|Phuong 5, Chau Thanh, An Giang|0844654675|hainam@nguyenhoang.com|Kinh doanh quoc te|5|HCMC
+0|MM444444|TRAN|THI K|1980|11 NINH KIEU, CAN THO|0676785678|thin@ehiojdsk.vn|10|m

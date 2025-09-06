@@ -1,0 +1,10 @@
+DD555555,Pham Minh D Pham Minh D Pham Minh D Pham Minh D,SU25,Java
+EE666666,Vo Thi E,FA22,C/C++
+EE666666,Vo Thi E,FA22,Java
+FF777777,Hoang Van F,SP20,.Net
+GG888888,Do Thi G,SP21,Java
+HH999999,Nguyen Tuan H,SU24,C/C++
+II000000,Nguyen Thi I,SP25,.Net
+JJ111112,Tran Van J,SU22,Java
+KK123456,Nguyen Bao K,SP23,C/C++
+LL234567,Pham Hoang L,FA21,.Net
